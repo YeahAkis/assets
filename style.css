@@ -94,6 +94,7 @@ legend { padding: 0; margin-bottom: 8px; color: var(--muted); font-size: 15px; l
 
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
 .two h3 + p, .two h3 + ul, .two h2 + p { margin-top: 8px; }
+.two p + p { margin-top: 12px; }
 .two ul { padding-left: 20px; color: var(--second); }
 .two li + li { margin-top: 4px; }
 
