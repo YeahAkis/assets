@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ink Crew: animated comic characters for Unity and Godot</title>
+<meta name="description" content="Five comic characters with humanoid rigs, 49 animations, face swaps and an ink shader for Unity and Godot.">
+<link rel="canonical" href="https://yeahakis.github.io/assets/ink-crew/">
+<meta property="og:title" content="Ink Crew">
+<meta property="og:description" content="Five animated comic characters and an ink shader for Unity and Godot.">
+<meta property="og:image" content="https://yeahakis.github.io/assets/ink-crew/img/social.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg">
+<link rel="preload" href="../fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="viewer.js" defer></script>
+</head>
+<body>
+<header class="bar in">
+  <a class="home" href="../">Akis</a>
+  <nav aria-label="Main"><a href="../#packs">Packs</a><a href="../#license">License</a><a href="../#help">Help</a></nav>
+</header>
+<main>
+  <section class="scene">
+    <div class="in">
+      <h1>Ink Crew</h1>
+      <p>Five animated comic characters, and a shader that inks the rest of your game too</p>
+      <p class="soon">Coming soon to itch.io and the Unity Asset Store</p>
+    </div>
+    <img src="img/banner.webp" width="3840" height="900" alt="Rook, Mika, Sumi, Juno and Bram kicking, jumping, dancing and posing" fetchpriority="high">
+  </section>
+
+  <section class="section in">
+    <h2>Faces and colors</h2>
+    <p>Each character has 8 expressions and 3 color looks. All the faces are on one texture, and there's a template if you want to draw your own.</p>
+    <div class="try panel">
+      <img id="look" src="img/body-mika-0-happy.webp" width="640" height="1080" alt="Mika, happy face, in the original colors">
+      <div class="controls">
+        <fieldset><legend>Character</legend><div class="chips" id="people"></div></fieldset>
+        <fieldset><legend>Colors</legend><div class="chips" id="looks"></div></fieldset>
+        <fieldset><legend>Expression</legend><div class="faces" id="faces">
+          <button type="button" data-face="neutral" aria-pressed="false"><img src="img/face-mika-0-neutral.webp" width="320" height="360" alt=""><span>neutral</span></button>
+          <button type="button" data-face="happy" aria-pressed="true"><img src="img/face-mika-0-happy.webp" width="320" height="360" alt=""><span>happy</span></button>
+          <button type="button" data-face="surprised" aria-pressed="false"><img src="img/face-mika-0-surprised.webp" width="320" height="360" alt=""><span>surprised</span></button>
+          <button type="button" data-face="angry" aria-pressed="false"><img src="img/face-mika-0-angry.webp" width="320" height="360" alt=""><span>angry</span></button>
+          <button type="button" data-face="sad" aria-pressed="false"><img src="img/face-mika-0-sad.webp" width="320" height="360" alt=""><span>sad</span></button>
+          <button type="button" data-face="wink" aria-pressed="false"><img src="img/face-mika-0-wink.webp" width="320" height="360" alt=""><span>wink</span></button>
+          <button type="button" data-face="hurt" aria-pressed="false"><img src="img/face-mika-0-hurt.webp" width="320" height="360" alt=""><span>hurt</span></button>
+          <button type="button" data-face="blink" aria-pressed="false"><img src="img/face-mika-0-blink.webp" width="320" height="360" alt=""><span>blink</span></button>
+        </div></fieldset>
+        <div class="snippet"><div class="chips" id="engines" role="group" aria-label="Code for"></div><pre id="code" tabindex="0">character.Face.Show("happy");</pre></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section in split">
+    <div>
+      <h2>Trailer</h2>
+      <p>The fights are from the playground level. Music and sounds aren't in the pack.</p>
+    </div>
+    <div class="panel"><video controls playsinline preload="none" poster="img/play-7.webp" width="1280" height="720" aria-label="Ink Crew trailer"><source src="trailer.mp4" type="video/mp4"></video></div>
+  </section>
+
+  <section class="section in split">
+    <div>
+      <h2>Styles</h2>
+      <p>There are four, and you can make your own. Lines, shadows, halftone, fringes and paper grain are all in one settings file.</p>
+      <div class="chips" id="styles"></div>
+      <p class="note" id="note">Brushed shadows with red and cyan fringes</p>
+    </div>
+    <div class="panel"><img id="style" src="img/style-ink.webp" width="1600" height="900" alt="The crew in the Ink style" loading="lazy"></div>
+  </section>
+
+  <section class="section in">
+    <h2>49 animations</h2>
+    <p>Every character has all of them, and they work on other humanoid characters too. There's no root motion.</p>
+    <dl class="clips">
+      <div><dt>Movement</dt><dd>idle, walk, run, sprint, walk back, strafe left, strafe right, crouch idle, crouch walk, jump, double jump, fall, land, slide, dodge roll, dodge back</dd></div>
+      <div><dt>Fighting</dt><dd>fight idle, block, jab, cross, hook, uppercut, kick, spin kick, combo, ground slam, hit light, hit heavy, knockdown, get up</dd></div>
+      <div><dt>Emotes</dt><dd>wave, salute, stretch, groove, dance, look around, clap, cheer, point, shrug, laugh, think, victory, talk, hands on hips</dd></div>
+      <div><dt>Actions</dt><dd>sit, pick up, interact, throw</dd></div>
+    </dl>
+  </section>
+
+  <section class="section in two">
+    <div>
+      <h3>In Unity</h3>
+      <ul>
+        <li>Unity 6000.7 with URP and Render Graph</li>
+        <li>Humanoid avatars</li>
+        <li>Two menu items set up your renderer and scene</li>
+        <li>The playground needs the Input System package</li>
+      </ul>
+    </div>
+    <div>
+      <h3>In Godot</h3>
+      <ul>
+        <li>Godot 4.7 with the Forward+ renderer</li>
+        <li>Skeletons mapped to SkeletonProfileHumanoid</li>
+        <li>An addon with one tool that sets up your scene</li>
+        <li>Written in GDScript</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Full pack</h3>
+      <p>All five characters, every shader and style, the showroom, and a playground level where you can run, dodge and fight.</p>
+    </div>
+    <div>
+      <h3>Single characters</h3>
+      <p>One character with all 49 clips, the same shaders and styles, and the showroom. You can add more to the same project later.</p>
+    </div>
+  </section>
+
+  <section class="section in">
+    <h2>Model details</h2>
+    <table>
+      <thead><tr><th scope="col">Character</th><th scope="col">Triangles</th><th scope="col">Bones</th></tr></thead>
+      <tbody><tr><th scope="row">Mika</th><td>31,654</td><td>64</td></tr>
+<tr><th scope="row">Rook</th><td>35,460</td><td>55</td></tr>
+<tr><th scope="row">Juno</th><td>28,762</td><td>60</td></tr>
+<tr><th scope="row">Sumi</th><td>39,264</td><td>57</td></tr>
+<tr><th scope="row">Bram</th><td>35,328</td><td>53</td></tr></tbody>
+    </table>
+  </section>
+</main>
+<footer><div class="in"><span>Made by <a href="https://github.com/YeahAkis">Akis</a></span><span>Not affiliated with Unity Technologies or the Godot Foundation</span></div></footer>
+</body>
+</html>
